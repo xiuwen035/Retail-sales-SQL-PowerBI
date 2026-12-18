@@ -34,9 +34,9 @@ To enable dynamic filtering for executives, I connected the cleaned MySQL databa
 * `Total Discount Given` = `SUM(sales_data[discount_applied])`
 
 ### Dashboard Preview
-(<img width="1601" height="1077" alt="螢幕擷取畫面 (916)" src="https://github.com/user-attachments/assets/a96c87b4-a189-4716-ab8b-4e0d273263c3" />
+<img width="1601" height="1077" alt="螢幕擷取畫面 (916)" src="https://github.com/user-attachments/assets/a96c87b4-a189-4716-ab8b-4e0d273263c3" />
 
-)
+
 
 📥 **[Download the Power BI Report (.pbix)](./multinational_retail_sales_dashboard.pbix)** *(Requires Power BI Desktop to view data model and DAX formulas)*
 
