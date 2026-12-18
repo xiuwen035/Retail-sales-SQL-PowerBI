@@ -5,8 +5,6 @@ A multinational retail company operating across six countries (US, UK, China, Ca
 
 In this end-to-end data analytics project, I built a data cleaning and integration pipeline by importing raw CSV datasets directly into **MySQL**, followed by an interactive executive dashboard in **Power BI** to uncover regional profitability, sales trends, and pricing strategy insights.
 
-🔗 **[View Full Interactive Showcase & Video Demo on Notion](https://app.notion.com/p/Port-43a28c2aaca58045bacbc2c40c53a48a?source=copy_link)**
-
 ---
 
 ## 🛠️ Tech Stack & Tools
