@@ -17,7 +17,7 @@ In this end-to-end data analytics project, I built a data cleaning and integrati
 ---
 
 ## 🔄 Data Workflow & SQL Implementation
-The complete SQL script is available in [`sales_analysis.sql`](./[請改成你上傳的SQL檔名.sql]). Key steps include:
+The complete SQL script is available in [`sales_analysis.sql`](./retail_sales_cleaning_and_analysis). Key steps include:
 1. **Data Ingestion & Integration:** Imported 6 separate country-level raw CSV datasets directly into MySQL and consolidated them into a unified master table (`sales_data`) using `UNION ALL`.
 2. **Data Cleaning & Validation:** 
    * Checked for missing (`NULL`) values across critical columns and imputed missing quantities and unit prices using business rules and column averages (`AVG()`).
@@ -40,8 +40,7 @@ To enable dynamic filtering for executives, I connected the cleaned MySQL databa
 
 ])
 
-📥 **[Download the Power BI Report (.pbix)](./[
-])** *(Requires Power BI Desktop to view data model and DAX formulas)*
+📥 **[Download the Power BI Report (.pbix)](./multinational_retail_sales_dashboard)** *(Requires Power BI Desktop to view data model and DAX formulas)*
 
 ---
 
