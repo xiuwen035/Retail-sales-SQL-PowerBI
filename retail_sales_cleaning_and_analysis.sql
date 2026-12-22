@@ -79,7 +79,7 @@ SELECT
     SUM(`Total Amount`) AS `Total Revenue`,
     SUM(`Profit`) AS `Total Profit`
 FROM `sales data`
-WHERE `Date` BETWEEN '2025-02-10' AND '2025-02-14'
+WHERE `Date` BETWEEN '2025-02-10' AND '2025-02-16'
 GROUP BY `Country`
 ORDER BY `Total Revenue` DESC;
 
